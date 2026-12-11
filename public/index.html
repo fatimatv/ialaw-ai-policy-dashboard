@@ -2702,6 +2702,21 @@
         evidence: "Aplicación obligatoria para órganos, personal, practicantes, proveedores y consultores; derechos, dignidad, autonomía, privacidad, no discriminación y protección reforzada de personas vulnerables; riesgos, seguridad, datos, supervisión humana, transparencia, rendición de cuentas, trazabilidad, propiedad intelectual, formación, monitoreo, mejora continua y gobernanza institucional.",
         source: "https://www.gob.pe/institucion/sunedu/normas-legales/8851003-0036-2026-sunedu-cd",
         scores: { rights: 3, privacy: 3, human: 3, transparency: 3, risk: 3, bias: 3, accountability: 3, copyright: 3, training: 3, sustainability: 3, governance: 3, inventory: 2 }
+      },
+      {
+        id: "produce-policy",
+        name: "PRODUCE",
+        longName: "Ministerio de la Producción",
+        sector: "Producción, industria y pesca",
+        instrument: "Resolución Ministerial N.° 00429-2026-PRODUCE / Política Institucional para el Uso Seguro, Responsable y Ético de la Inteligencia Artificial",
+        approval: "2026-12-10",
+        publication: "2026-12-10",
+        focus: "Política obligatoria para servidores civiles y locadores del ministerio, sus órganos y programas nacionales financiados por la Unidad Ejecutora 001; regula las soluciones de IA desarrolladas, adquiridas o utilizadas por la entidad.",
+        difference: "Distingue las funciones del Comité de Gobierno y Transformación Digital, el OIA, los oficiales de Seguridad, Gobierno de Datos y Datos Personales, la OGTI y las áreas usuarias; vincula la gobernanza con la actividad productiva y el aprovechamiento de recursos hidrobiológicos e industriales.",
+        evidence: "Resolución aprobatoria y anexo de cinco páginas: ámbito obligatorio, catorce principios, supervisión humana, privacidad y protección de datos, transparencia, sesgos, propiedad intelectual, riesgos, ciberseguridad, incidentes, aprobación de iniciativas por el Comité y revisión anual. La mención funcional al OIA en la política no constituye una nueva designación.",
+        source: "https://www.gob.pe/institucion/produce/normas-legales/8917301-00429-2026-produce",
+        annex: "https://cdn.www.gob.pe/uploads/document/file/11102419/8917301-politica-institucional-de-ia-produce.pdf",
+        scores: { rights: 3, privacy: 3, human: 3, transparency: 3, risk: 3, bias: 3, accountability: 3, copyright: 3, training: 3, sustainability: 3, governance: 3, inventory: 3 }
       }
     ];
 
@@ -3030,7 +3045,7 @@
     ];
 
     const firstWaveUniverse = 581;
-    const compliantPolicyInstitutionIds = new Set(["indecopi", "onpe", "osinergmin", "onp", "apci", "ceplan", "itp", "sunat", "servir", "sunarp", "ositran", "midis", "smv-policy", "oece", "inacal", "mef", "osinfor", "reniec", "igp", "tc", "bnp", "minsa-policy", "amazonas", "sunass-policy", "sunafil", "proinversion-policy", "seman", "conadis", "jne", "ancash", "sunedu"]);
+    const compliantPolicyInstitutionIds = new Set(["indecopi", "onpe", "osinergmin", "onp", "apci", "ceplan", "itp", "sunat", "servir", "sunarp", "ositran", "midis", "smv-policy", "oece", "inacal", "mef", "osinfor", "reniec", "igp", "tc", "bnp", "minsa-policy", "amazonas", "sunass-policy", "sunafil", "proinversion-policy", "seman", "conadis", "jne", "ancash", "sunedu", "produce-policy"]);
     const state = {
       selected: "igp",
       dateMode: "publication",
@@ -3447,7 +3462,7 @@
       document.querySelector("#sources").innerHTML = institutions.map((inst) => `
         <li><strong>${inst.name}.</strong> ${inst.instrument}. Fecha de publicación: ${formatDate(inst.publication)}. ${
           inst.source.startsWith("http") ? `<a href="${inst.source}" target="_blank" rel="noreferrer">Fuente oficial</a>` : inst.source
-        }</li>
+        }${inst.annex ? ` · <a href="${inst.annex}" target="_blank" rel="noreferrer">Anexo</a>` : ""}</li>
       `).join("");
     }
 
