@@ -3090,7 +3090,9 @@
         longName: "Consejo Nacional para la Integración de la Persona con Discapacidad",
         date: "2026-12-17",
         person: "Jhonatan Antonio Urquia Musayon",
-        role: "Cargo de origen no especificado en la resolución",
+        role: "La resolución no especifica el cargo de origen.",
+        directoryNote: "lo registra en la Oficina de Tecnologías de la Información como «A. Informática I».",
+        directoryUrl: "https://www.mimp.gob.pe/directorio/directorio_conadis/busqueda_consulta_oficina.php#fila-722",
         modality: "En adición a sus funciones",
         instrument: "Resolución de Gerencia General N.° D000119-2026-CONADIS-GG",
         source: "https://www.gob.pe/institucion/conadis/normas-legales/8951680-d000119-2026-conadis-gg",
@@ -3564,7 +3566,7 @@
     function renderOia() {
       const query = state.oiaSearch.trim().toLowerCase();
       const data = oiaDesignations
-        .filter((item) => !query || [item.entity, item.longName, item.person, item.role, item.instrument, item.detail].join(" ").toLowerCase().includes(query))
+        .filter((item) => !query || [item.entity, item.longName, item.person, item.role, item.directoryNote, item.instrument, item.detail].join(" ").toLowerCase().includes(query))
         .sort((a, b) => b.date.localeCompare(a.date) || a.entity.localeCompare(b.entity));
       const latestDesignation = oiaDesignations
         .slice()
@@ -3590,11 +3592,11 @@
             <time>${formatDate(item.date)}</time>
           </div>
           <p class="oia-person">${item.person}</p>
-          <p class="oia-role">${item.role}</p>
+          <p class="oia-role">${item.role}${item.directoryNote ? ` El <a href="${item.directoryUrl}" target="_blank" rel="noreferrer"><u>directorio institucional de CONADIS</u></a> ${item.directoryNote}` : ""}</p>
           <p class="oia-modality">${item.modality}</p>
           <p class="oia-detail">${item.detail}</p>
           <p class="oia-source"><strong>Instrumento:</strong> ${item.instrument}</p>
-          <a href="${item.source}" target="_blank" rel="noreferrer">Ver fuente oficial</a>
+          <a href="${item.source}" target="_blank" rel="noreferrer">${item.directoryNote ? "Ver resolución de designación" : "Ver fuente oficial"}</a>
         </article>
       `).join("") : "<p class=\"empty-state\">No encontramos designaciones que coincidan con la búsqueda.</p>";
 
