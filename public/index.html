@@ -2746,6 +2746,21 @@
         source: "https://www.gob.pe/institucion/sutran/normas-legales/8914628-d000075-2026-sutran-sp",
         annex: "https://cdn.www.gob.pe/uploads/document/file/11098292/8914628-politica-institucional-para-el-uso-seguro-de-la-ia.pdf",
         scores: { rights: 3, privacy: 3, human: 3, transparency: 3, risk: 3, bias: 3, accountability: 3, copyright: 3, training: 3, sustainability: 3, governance: 3, inventory: 2 }
+      },
+      {
+        id: "senace-policy",
+        name: "SENACE",
+        longName: "Servicio Nacional de Certificación Ambiental para las Inversiones Sostenibles",
+        sector: "Certificación ambiental",
+        instrument: "Resolución de Presidencia Ejecutiva N.° D000078-2026-SENACE-PE / Política para promover el uso seguro, responsable, ético y transparente de la inteligencia artificial",
+        approval: "2026-12-24",
+        publication: "2026-12-24",
+        focus: "Política obligatoria para los colaboradores del SENACE y las personas naturales o jurídicas vinculadas con la entidad. Orienta el uso de IA a la mejora de los servicios y de la evaluación de la viabilidad ambiental de los proyectos de inversión.",
+        difference: "Exige clasificar el riesgo de cada sistema antes de desarrollarlo o adquirirlo. Para los sistemas de alto riesgo, requiere evaluación de impacto, transparencia algorítmica y supervisión humana con personal facultado para detener o corregir sus decisiones.",
+        evidence: "Resolución aprobatoria y anexo de cuatro páginas, secciones II y IV a VI. Establece privacidad desde el diseño, auditorías de seguridad y gestión de incidentes en el SGSI, trazabilidad, prevención de sesgos, respeto del derecho de autor, capacitación y sostenibilidad. El Comité prioriza y aprueba iniciativas estratégicas y el OIA mantiene el inventario de sistemas y herramientas autorizados, con responsable, finalidad y nivel de riesgo.",
+        source: "https://www.gob.pe/institucion/senace/normas-legales/8973172-d000078-2026-senace-pe",
+        annex: "https://cdn.www.gob.pe/uploads/document/file/11178779/8973172-politica-para-promover-el-uso-seguro-responsable-etico-y-transparente-de-inteligencia-artificial-en-el-senace.pdf?v=1798122425",
+        scores: { rights: 3, privacy: 3, human: 3, transparency: 3, risk: 3, bias: 3, accountability: 3, copyright: 3, training: 3, sustainability: 3, governance: 3, inventory: 3 }
       }
     ];
 
@@ -3148,7 +3163,7 @@
     ];
 
     const firstWaveUniverse = 581;
-    const compliantPolicyInstitutionIds = new Set(["indecopi", "onpe", "osinergmin", "onp", "apci", "ceplan", "itp", "sunat", "servir", "sunarp", "ositran", "midis", "smv-policy", "oece", "inacal", "mef", "osinfor", "reniec", "igp", "tc", "bnp", "minsa-policy", "amazonas", "sunass-policy", "sunafil", "proinversion-policy", "seman", "conadis", "jne", "ancash", "sunedu", "produce-policy", "sutran-policy"]);
+    const compliantPolicyInstitutionIds = new Set(["indecopi", "onpe", "osinergmin", "onp", "apci", "ceplan", "itp", "sunat", "servir", "sunarp", "ositran", "midis", "smv-policy", "oece", "inacal", "mef", "osinfor", "reniec", "igp", "tc", "bnp", "minsa-policy", "amazonas", "sunass-policy", "sunafil", "proinversion-policy", "seman", "conadis", "jne", "ancash", "sunedu", "produce-policy", "sutran-policy", "senace-policy"]);
     const state = {
       selected: "igp",
       dateMode: "publication",
@@ -3408,6 +3423,8 @@
         "tc.inventory": "Aprobación y documentación de cada implementación",
         "bnp.inventory": "SGIA para el ciclo de vida",
         "cpmp-policy.inventory": "Autorización de uso y evaluación previa al despliegue",
+        "senace-policy.risk": "Clasificación previa y evaluación de impacto para alto riesgo",
+        "senace-policy.inventory": "Inventario de herramientas autorizadas y aprobación de iniciativas estratégicas",
         "itp.bias": "No aparece como compromiso autónomo",
         "ceplan.governance": "Principios sin arquitectura operativa",
         "apci.governance": "Incluye gobernanza de internet",
