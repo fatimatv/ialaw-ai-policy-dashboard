@@ -2748,6 +2748,21 @@
         scores: { rights: 3, privacy: 3, human: 3, transparency: 3, risk: 3, bias: 3, accountability: 3, copyright: 3, training: 3, sustainability: 3, governance: 3, inventory: 2 }
       },
       {
+        id: "mre-policy",
+        name: "MRE",
+        longName: "Ministerio de Relaciones Exteriores",
+        sector: "Relaciones exteriores",
+        instrument: "Resolución Ministerial N.° 843-2026-RE / Política Institucional del Uso Seguro, Responsable y Ético de los Sistemas Basados en Inteligencia Artificial",
+        approval: "2026-12-23",
+        publication: "2026-12-23",
+        focus: "Obliga a todos los órganos y unidades orgánicas de la Cancillería a implementar la política. Abarca la adquisición, contratación, implementación y, cuando corresponda, el desarrollo de sistemas de IA.",
+        difference: "Exige inventariar los sistemas y clasificarlos por riesgo. Para los de mayor riesgo, exige evaluar el impacto y aplicar supervisión humana, incluida la revisión de decisiones que puedan afectar derechos o servicios consulares. Prioriza mantener los datos institucionales bajo jurisdicción nacional.",
+        evidence: "Artículos 1 y 2 y anexo (pág. 6, literales a–h). Promueve un sistema de gestión de IA (SGIA) basado en la NTP-ISO/IEC 42001:2025 y exige seguimiento periódico, trazabilidad y reportes a la Alta Dirección. Incluye capacitación, privacidad, transparencia y reglas de autoría y titularidad para la IA generativa.",
+        source: "https://www.gob.pe/institucion/rree/normas-legales/8980484-843-2026-re",
+        annex: "https://cdn.www.gob.pe/uploads/document/file/11193191/8980484-resolucion-ministerial-n-843-2026-re.pdf#page=6",
+        scores: { rights: 3, privacy: 3, human: 3, transparency: 3, risk: 3, bias: 1, accountability: 3, copyright: 3, training: 3, sustainability: 2, governance: 3, inventory: 3 }
+      },
+      {
         id: "senace-policy",
         name: "SENACE",
         longName: "Servicio Nacional de Certificación Ambiental para las Inversiones Sostenibles",
@@ -3163,7 +3178,7 @@
     ];
 
     const firstWaveUniverse = 581;
-    const compliantPolicyInstitutionIds = new Set(["indecopi", "onpe", "osinergmin", "onp", "apci", "ceplan", "itp", "sunat", "servir", "sunarp", "ositran", "midis", "smv-policy", "oece", "inacal", "mef", "osinfor", "reniec", "igp", "tc", "bnp", "minsa-policy", "amazonas", "sunass-policy", "sunafil", "proinversion-policy", "seman", "conadis", "jne", "ancash", "sunedu", "produce-policy", "sutran-policy", "senace-policy"]);
+    const compliantPolicyInstitutionIds = new Set(["indecopi", "onpe", "osinergmin", "onp", "apci", "ceplan", "itp", "sunat", "servir", "sunarp", "ositran", "midis", "smv-policy", "oece", "inacal", "mef", "osinfor", "reniec", "igp", "tc", "bnp", "minsa-policy", "amazonas", "sunass-policy", "sunafil", "proinversion-policy", "seman", "conadis", "jne", "ancash", "sunedu", "produce-policy", "sutran-policy", "mre-policy", "senace-policy"]);
     const state = {
       selected: "igp",
       dateMode: "publication",
@@ -3423,6 +3438,11 @@
         "tc.inventory": "Aprobación y documentación de cada implementación",
         "bnp.inventory": "SGIA para el ciclo de vida",
         "cpmp-policy.inventory": "Autorización de uso y evaluación previa al despliegue",
+        "mre-policy.human": "Revisión humana de decisiones que puedan afectar derechos o servicios consulares",
+        "mre-policy.transparency": "Transparencia expresa en el literal c, sin desarrollar la explicabilidad",
+        "mre-policy.bias": "Remisión general a los principios del reglamento, sin medidas específicas sobre sesgos",
+        "mre-policy.sustainability": "Los considerandos mencionan el uso sostenible, sin medidas específicas en el anexo",
+        "mre-policy.inventory": "Inventario y clasificación por riesgo. El SGIA toma como referencia la NTP-ISO/IEC 42001:2025",
         "senace-policy.risk": "Clasificación previa y evaluación de impacto para alto riesgo",
         "senace-policy.inventory": "Inventario de herramientas autorizadas y aprobación de iniciativas estratégicas",
         "itp.bias": "No aparece como compromiso autónomo",
