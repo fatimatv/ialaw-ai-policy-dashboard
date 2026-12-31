@@ -2195,7 +2195,7 @@
         <div>
           <p class="eyebrow">Gobierno y gestión institucional</p>
           <h1 id="oiaTitle">Oficiales de Inteligencia Artificial</h1>
-          <p class="lead">Consulta las designaciones formalizadas y contrasta el nivel de desarrollo de sus funciones en cada acto administrativo.</p>
+          <p class="lead">Consulta las designaciones y los encargos temporales y contrasta el nivel de desarrollo de sus funciones en cada acto administrativo.</p>
         </div>
         <div class="summary" id="oiaSummary"></div>
       </div>
@@ -2203,8 +2203,8 @@
       <section class="panel oia-directory-panel">
         <div class="panel-head">
           <div>
-            <h2>Designaciones registradas</h2>
-            <p>Información extraída de las resoluciones oficiales revisadas.</p>
+            <h2>Designaciones y encargos</h2>
+            <p>Las fechas corresponden a la emisión de cada resolución. Los encargos temporales se muestran por separado.</p>
           </div>
           <input id="oiaSearch" class="control" type="search" placeholder="Buscar entidad, persona o función" aria-label="Buscar designación de Oficial de IA" />
         </div>
@@ -2215,7 +2215,7 @@
         <div class="panel-head">
           <div>
             <h2>Comparación de funciones</h2>
-            <p>“Directa” identifica una función detallada en la resolución; “por remisión”, una función atribuida mediante referencia expresa a la ENIA; “no señalada”, ausencia de desarrollo adicional en el acto.</p>
+            <p>“Directa” identifica una función detallada en la resolución; “por remisión”, una función atribuida mediante referencia expresa a la ENIA o a la Directiva N.° 002-2026-PCM/SGTD; “no señalada”, ausencia de desarrollo adicional en el acto.</p>
           </div>
           <div class="oia-legend" aria-label="Leyenda de nivel de detalle">
             <span class="oia-status direct">Directa</span>
@@ -3180,17 +3180,42 @@
         instrument: "Resolución de Secretaría General N.° 000124-2026-SG/ONPE",
         source: "https://www.gob.pe/institucion/onpe/normas-legales/8981069",
         detail: "La ONPE emitió la resolución el 23 de diciembre de 2026 y la publicó en gob.pe el 28 de diciembre. Los considerandos citan la ENIA para la coordinación del gobierno y la gestión de IA, la formulación del Plan de Acción con las áreas especializadas y el seguimiento de su ejecución. El artículo tercero encarga al Comité, a través de su líder, comunicar y registrar la designación en un máximo de siete días hábiles desde la emisión."
+      },
+      {
+        id: "mtc-oia",
+        entity: "MTC",
+        longName: "Ministerio de Transportes y Comunicaciones",
+        date: "2026-12-30",
+        person: "Melvin Angel Gago Rodrigo",
+        role: "Director General de la Oficina General de Tecnología de la Información",
+        modality: "Designación en adición a sus funciones.",
+        instrument: "Resolución Secretarial N.° 152-2026-MTC/04",
+        source: "https://www.gob.pe/institucion/mtc/normas-legales/8990922-152-2026-mtc-04",
+        detail: "La resolución verifica el cumplimiento del perfil y no detalla funciones específicas del oficial. El artículo 3 encarga al Comité de Gobierno y Transformación Digital, a través de su líder, comunicar la designación a la SGTD y registrarla en la Plataforma de Cumplimiento Digital en un máximo de siete días hábiles desde la emisión."
+      },
+      {
+        id: "sunarp-encargo",
+        entity: "SUNARP",
+        label: "SUNARP (encargo)",
+        longName: "Superintendencia Nacional de los Registros Públicos",
+        date: "2026-12-30",
+        person: "Javier Altamirano Olano",
+        role: "Desarrollador de Software de la Oficina de Tecnologías de la Información",
+        modality: "Encargo temporal del 5 al 13 de enero de 2027, en adición a sus funciones, por ausencia del titular Roberto Aldo Salazar Castillo.",
+        instrument: "Resolución de la Gerencia General N.° 00211-2026-SUNARP/GG",
+        source: "https://www.gob.pe/institucion/sunarp/normas-legales/8996027-00211-2026-sunarp-gg",
+        detail: "Ejerce las funciones de los artículos 10 y 17 de la Directiva N.° 002-2026-PCM/SGTD con autonomía técnica. Reporta a la Gerencia General e integra el Comité con voz y voto. Debe abstenerse de evaluar asuntos bajo su responsabilidad directa y comunicarlos para revisión independiente. Al concluir, entrega un informe de gestión y transferencia de conocimiento."
       }
     ];
 
     const oiaFunctions = [
-      { label: "Coordinar el gobierno y la gestión de IA", reniec: "reference", minsa: "none", smv: "direct", pronatel: "reference", proinversion: "reference", sineace: "reference", ipen: "reference", mininter: "reference", "sunarp-oia": "direct", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "reference", serfor: "reference", cpmp: "reference", vivienda: "reference", uniadi: "direct", lurigancho: "direct", sunass: "reference", sutran: "reference", jnj: "none", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "reference", onp: "reference", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "reference", "onpe-oia": "reference" },
-      { label: "Formular o proponer el Plan de Acción de IA", reniec: "reference", minsa: "none", smv: "direct", pronatel: "reference", proinversion: "reference", sineace: "reference", ipen: "reference", mininter: "none", "sunarp-oia": "direct", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "none", serfor: "reference", cpmp: "reference", vivienda: "none", uniadi: "none", lurigancho: "direct", sunass: "reference", sutran: "reference", jnj: "reference", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "none", onp: "reference", "senace-oia": "reference", "conadis-oia": "reference", "minedu-oia": "none", "onpe-oia": "reference" },
-      { label: "Identificar, diseñar o planificar casos de uso", reniec: "reference", minsa: "none", smv: "none", pronatel: "reference", proinversion: "none", sineace: "reference", ipen: "reference", mininter: "none", "sunarp-oia": "none", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "none", serfor: "reference", cpmp: "reference", vivienda: "none", uniadi: "none", lurigancho: "none", sunass: "reference", sutran: "reference", jnj: "reference", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "none", onp: "reference", "senace-oia": "reference", "conadis-oia": "reference", "minedu-oia": "none", "onpe-oia": "none" },
-      { label: "Hacer seguimiento e informar al Comité de Gobierno y Transformación Digital", reniec: "reference", minsa: "none", smv: "direct", pronatel: "reference", proinversion: "reference", sineace: "none", ipen: "reference", mininter: "reference", "sunarp-oia": "direct", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "none", serfor: "reference", cpmp: "reference", vivienda: "reference", uniadi: "direct", lurigancho: "direct", sunass: "reference", sutran: "reference", jnj: "reference", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "reference", onp: "reference", "senace-oia": "reference", "conadis-oia": "reference", "minedu-oia": "none", "onpe-oia": "reference" },
-      { label: "Coordinar unidades especializadas para el Plan de Acción", reniec: "none", minsa: "none", smv: "direct", pronatel: "none", proinversion: "reference", sineace: "reference", ipen: "none", mininter: "none", "sunarp-oia": "direct", "midis-oia": "none", senamhi: "none", "osinergmin-oia": "none", "mef-oia": "reference", serfor: "none", cpmp: "none", vivienda: "none", uniadi: "none", lurigancho: "direct", sunass: "none", sutran: "none", jnj: "none", oefa: "none", anin: "none", "pj-oia": "none", "produce-oia": "none", bnp: "none", onp: "none", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "none", "onpe-oia": "reference" },
-      { label: "Supervisar modelos de IA de alto riesgo", reniec: "none", minsa: "none", smv: "direct", pronatel: "none", proinversion: "none", sineace: "none", ipen: "none", mininter: "none", "sunarp-oia": "none", "midis-oia": "none", senamhi: "none", "osinergmin-oia": "none", "mef-oia": "none", serfor: "none", cpmp: "none", vivienda: "none", uniadi: "none", lurigancho: "none", sunass: "none", sutran: "none", jnj: "none", oefa: "none", anin: "none", "pj-oia": "none", "produce-oia": "none", bnp: "none", onp: "none", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "none", "onpe-oia": "none" },
-      { label: "Registrar avances en la Plataforma de Cumplimiento Digital", reniec: "none", minsa: "none", smv: "direct", pronatel: "none", proinversion: "reference", sineace: "none", ipen: "none", mininter: "none", "sunarp-oia": "none", "midis-oia": "none", senamhi: "none", "osinergmin-oia": "none", "mef-oia": "none", serfor: "none", cpmp: "none", vivienda: "none", uniadi: "none", lurigancho: "none", sunass: "none", sutran: "none", jnj: "none", oefa: "none", anin: "none", "pj-oia": "none", "produce-oia": "none", bnp: "none", onp: "none", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "none", "onpe-oia": "none" }
+      { label: "Coordinar el gobierno y la gestión de IA", reniec: "reference", minsa: "none", smv: "direct", pronatel: "reference", proinversion: "reference", sineace: "reference", ipen: "reference", mininter: "reference", "sunarp-oia": "direct", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "reference", serfor: "reference", cpmp: "reference", vivienda: "reference", uniadi: "direct", lurigancho: "direct", sunass: "reference", sutran: "reference", jnj: "none", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "reference", onp: "reference", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "reference", "onpe-oia": "reference", "mtc-oia": "none", "sunarp-encargo": "reference" },
+      { label: "Formular o proponer el Plan de Acción de IA", reniec: "reference", minsa: "none", smv: "direct", pronatel: "reference", proinversion: "reference", sineace: "reference", ipen: "reference", mininter: "none", "sunarp-oia": "direct", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "none", serfor: "reference", cpmp: "reference", vivienda: "none", uniadi: "none", lurigancho: "direct", sunass: "reference", sutran: "reference", jnj: "reference", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "none", onp: "reference", "senace-oia": "reference", "conadis-oia": "reference", "minedu-oia": "none", "onpe-oia": "reference", "mtc-oia": "none", "sunarp-encargo": "reference" },
+      { label: "Identificar, diseñar o planificar casos de uso", reniec: "reference", minsa: "none", smv: "none", pronatel: "reference", proinversion: "none", sineace: "reference", ipen: "reference", mininter: "none", "sunarp-oia": "none", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "none", serfor: "reference", cpmp: "reference", vivienda: "none", uniadi: "none", lurigancho: "none", sunass: "reference", sutran: "reference", jnj: "reference", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "none", onp: "reference", "senace-oia": "reference", "conadis-oia": "reference", "minedu-oia": "none", "onpe-oia": "none", "mtc-oia": "none", "sunarp-encargo": "reference" },
+      { label: "Hacer seguimiento e informar al Comité de Gobierno y Transformación Digital", reniec: "reference", minsa: "none", smv: "direct", pronatel: "reference", proinversion: "reference", sineace: "none", ipen: "reference", mininter: "reference", "sunarp-oia": "direct", "midis-oia": "reference", senamhi: "reference", "osinergmin-oia": "reference", "mef-oia": "none", serfor: "reference", cpmp: "reference", vivienda: "reference", uniadi: "direct", lurigancho: "direct", sunass: "reference", sutran: "reference", jnj: "reference", oefa: "reference", anin: "none", "pj-oia": "reference", "produce-oia": "reference", bnp: "reference", onp: "reference", "senace-oia": "reference", "conadis-oia": "reference", "minedu-oia": "none", "onpe-oia": "reference", "mtc-oia": "none", "sunarp-encargo": "reference" },
+      { label: "Coordinar unidades especializadas para el Plan de Acción", reniec: "none", minsa: "none", smv: "direct", pronatel: "none", proinversion: "reference", sineace: "reference", ipen: "none", mininter: "none", "sunarp-oia": "direct", "midis-oia": "none", senamhi: "none", "osinergmin-oia": "none", "mef-oia": "reference", serfor: "none", cpmp: "none", vivienda: "none", uniadi: "none", lurigancho: "direct", sunass: "none", sutran: "none", jnj: "none", oefa: "none", anin: "none", "pj-oia": "none", "produce-oia": "none", bnp: "none", onp: "none", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "none", "onpe-oia": "reference", "mtc-oia": "none", "sunarp-encargo": "none" },
+      { label: "Supervisar modelos de IA de alto riesgo", reniec: "none", minsa: "none", smv: "direct", pronatel: "none", proinversion: "none", sineace: "none", ipen: "none", mininter: "none", "sunarp-oia": "none", "midis-oia": "none", senamhi: "none", "osinergmin-oia": "none", "mef-oia": "none", serfor: "none", cpmp: "none", vivienda: "none", uniadi: "none", lurigancho: "none", sunass: "none", sutran: "none", jnj: "none", oefa: "none", anin: "none", "pj-oia": "none", "produce-oia": "none", bnp: "none", onp: "none", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "none", "onpe-oia": "none", "mtc-oia": "none", "sunarp-encargo": "none" },
+      { label: "Registrar avances en la Plataforma de Cumplimiento Digital", reniec: "none", minsa: "none", smv: "direct", pronatel: "none", proinversion: "reference", sineace: "none", ipen: "none", mininter: "none", "sunarp-oia": "none", "midis-oia": "none", senamhi: "none", "osinergmin-oia": "none", "mef-oia": "none", serfor: "none", cpmp: "none", vivienda: "none", uniadi: "none", lurigancho: "none", sunass: "none", sutran: "none", jnj: "none", oefa: "none", anin: "none", "pj-oia": "none", "produce-oia": "none", bnp: "none", onp: "none", "senace-oia": "none", "conadis-oia": "none", "minedu-oia": "none", "onpe-oia": "none", "mtc-oia": "none", "sunarp-encargo": "none" }
     ];
 
 
@@ -3648,7 +3673,7 @@
 
     function renderOiaFunctionMatrix() {
       const columns = oiaDesignations;
-      const header = "<thead><tr><th>Función</th>" + columns.map((item) => "<th>" + item.entity + "</th>").join("") + "</tr></thead>";
+      const header = "<thead><tr><th>Función</th>" + columns.map((item) => "<th>" + (item.label || item.entity) + "</th>").join("") + "</tr></thead>";
       const body = "<tbody>" + oiaFunctions.map((row) => {
         const cells = columns.map((item) => {
           const status = oiaStatusMeta(row[item.id]);
@@ -3663,11 +3688,12 @@
     function renderOia() {
       const query = state.oiaSearch.trim().toLowerCase();
       const data = oiaDesignations
-        .filter((item) => !query || [item.entity, item.longName, item.person, item.role, item.directoryNote, item.instrument, item.detail].join(" ").toLowerCase().includes(query))
+        .filter((item) => !query || [item.entity, item.longName, item.person, item.role, item.modality, item.directoryNote, item.instrument, item.detail].join(" ").toLowerCase().includes(query))
         .sort((a, b) => b.date.localeCompare(a.date) || a.entity.localeCompare(b.entity));
       const latestDesignation = oiaDesignations
         .slice()
         .sort((a, b) => b.date.localeCompare(a.date) || a.entity.localeCompare(b.entity))[0];
+      const entityCount = new Set(oiaDesignations.map((item) => item.entity)).size;
       const latestEntities = oiaDesignations.filter((item) => item.date === latestDesignation.date).map((item) => item.entity);
       const directFunctions = oiaFunctions.reduce((total, row) => total + oiaDesignations.filter((item) => row[item.id] === "direct").length, 0);
       const referencedDesignations = oiaDesignations.filter((item) => {
@@ -3676,16 +3702,16 @@
       });
 
       document.querySelector("#oiaSummary").innerHTML = [
-        { label: "Designaciones", value: oiaDesignations.length, note: "actos administrativos revisados" },
-        { label: latestEntities.length > 1 ? "Últimas designaciones" : "Última designación", value: latestEntities.join(" y "), note: formatDate(latestDesignation.date) },
+        { label: "Actos registrados", value: oiaDesignations.length, note: entityCount + " entidades con designaciones o encargos" },
+        { label: latestEntities.length > 1 ? "Últimos actos" : "Último acto", value: latestEntities.join(" y "), note: formatDate(latestDesignation.date) },
         { label: "Funciones directas", value: directFunctions, note: "detalladas expresamente en los actos revisados" },
-        { label: "Por remisión", value: referencedDesignations.length, note: referencedDesignations.map((item) => item.entity).join(", ") }
+        { label: "Por remisión", value: referencedDesignations.length, note: referencedDesignations.map((item) => item.label || item.entity).join(", ") }
       ].map((item) => "<div class=\"metric\"><span>" + item.label + "</span><strong>" + item.value + "</strong><small>" + item.note + "</small></div>").join("");
 
       document.querySelector("#oiaDirectory").innerHTML = data.length ? data.map((item) => `
         <article class=\"oia-card\">
           <div class=\"oia-card-head\">
-            <div><h3>${item.entity}</h3><p>${item.longName}</p></div>
+            <div><h3>${item.label || item.entity}</h3><p>${item.longName}</p></div>
             <time>${formatDate(item.date)}</time>
           </div>
           <p class="oia-person">${item.person}</p>
@@ -3701,7 +3727,7 @@
       document.querySelector("#oiaInsights").innerHTML = [
         {
           title: "Mayor desarrollo operativo",
-          text: "SUNARP y SMV son las resoluciones con mayor detalle operativo. SUNARP incorpora Política, Plan de Acción, riesgos, supervisión humana, registro de sistemas, pruebas y reportes; SMV enfatiza modelos de alto riesgo, reporte trimestral y registro de avances."
+          text: "Las resoluciones de designación de SUNARP y SMV presentan el mayor detalle operativo. La Resolución N.° 00175-2026-SUNARP/GG incorpora Política, Plan de Acción, riesgos, supervisión humana, registro de sistemas, pruebas y reportes; SMV enfatiza modelos de alto riesgo, reporte trimestral y registro de avances."
         },
         {
           title: "Funciones por remisión",
